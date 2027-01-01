@@ -26,7 +26,7 @@ description: "Сцены с маскотом-шутом «Дурак Бот» б
 Общая часть, дословно, первой:
 
 ```
-Image 1 is the reference sheet of a stuffed jester toy character shown in three views: front, three-quarter and side. Draw exactly this character; its design, proportions, shapes, face, bells, boots, outlines and shading all come from image 1. Colours, as seen from the front: on the viewer's left a red hood half, a red arm and an orange leg; on the viewer's right an orange hood half, an orange arm and a red leg; the body and collar are red. Dashed stitch seams in a dark shade of the fabric they lie on: down the centre of the hood where red meets orange; a curved seam where each side horn joins the cap; down the centre of the body; along the edges of each arm and around its round paw; down each leg, bending into an arc across the boot to the toe, and just above the sole. Only one figure of the character appears in the picture. The character is shaded exactly as in image 1 in every scene: evenly lit from the front, flat fills with one soft tone step and the same small glossy band; the light of the scene falls only on the surroundings. Everything around the character is drawn in the manner of image 1: rounded, soft, toy-like simplified shapes, smooth clean fills, plain surfaces. The picture has a hierarchy of contrast in four steps. The character: the thickest outlines, the most saturated colour and the strongest contrast in the frame. Foreground main objects next to the character: thick outlines in a darker shade of their own colour, smooth plain fills, a little calmer in colour than the character. Middle distance: painted as lineless tonal silhouettes, their edges formed only by one colour area meeting another, in muted colours of one family with a few faint same-hue inner details. Background: the palest lineless shapes, softly graded, the lowest contrast in the frame.
+Image 1 is the reference sheet of a stuffed jester toy character shown in three views: front, three-quarter and side. Draw exactly this character; its design, proportions, shapes, face, bells, boots, outlines and shading all come from image 1. Colours, as seen from the front: on the viewer's left a red hood half, a red arm and an orange leg; on the viewer's right an orange hood half, an orange arm and a red leg; the body and collar are red. Dashed stitch seams in a dark shade of the fabric they lie on: down the centre of the hood where red meets orange; a curved seam where each side horn joins the cap; down the centre of the body; along the edges of each arm; down each leg, bending into an arc across the boot to the toe, and just above the sole. Only one figure of the character appears in the picture. The character is shaded exactly as in image 1 in every scene: evenly lit from the front, flat fills with one soft tone step and the same small glossy band; the light of the scene falls only on the surroundings. Everything around the character is drawn in the manner of image 1: rounded, soft, toy-like simplified shapes, smooth clean fills, plain surfaces. The picture has a hierarchy of contrast in four steps. The character: the thickest outlines, the most saturated colour and the strongest contrast in the frame. Foreground main objects next to the character: thick outlines in a darker shade of their own colour, smooth plain fills, a little calmer in colour than the character. Middle distance: painted as lineless tonal silhouettes, their edges formed only by one colour area meeting another, in muted colours of one family with a few faint same-hue inner details. Background: the palest lineless shapes, softly graded, the lowest contrast in the frame.
 ```
 
 Сразу после неё идёт абзац сцены.
@@ -51,6 +51,7 @@ Image 1 is the reference sheet of a stuffed jester toy character shown in three 
 - **Предметы в руках:** зажат между двумя лапами (`pressed between its two smooth round paws` — только для круглых лёгких предметов), лежит на лапе плашмя (`lies flat on top of its paw`), привязан к руке, прижат к телу (`tucked under its arm`), лапа лежит на предмете (`rests flat on top of`). Обхват одной лапой и нажим дают пальцы и складки-«костяшки».
 - **Лапа у лица** («лапа к щеке», «прикрыл рот») даёт «большой палец»: руку опустить или поднять в сторону.
 - **Взгляд словами не задавать:** фразы вроде `looks at` заменяют пуговицы на белые глаза со зрачками. Направление — поворотом и наклоном головы (`face turned straight to the viewer`).
+- **Лапа не смотрит торцом в камеру.** Когда круглый конец руки направлен прямо в объектив, модель замыкает шов руки в кружок на лапе, а такого шва в концепте нет. Руку разворачивать боком (`seen from the side, exactly as the arms look in the front view of image 1`), опускать вдоль тела или убирать из кадра. Исключение — очень крупная лапа с предметом на ней: там шов уходит вдоль руки.
 - **Про ноги и пропорции не писать ничего.**
 - **Запреты про детали персонажа не писать:** названная деталь рисуется.
 - **Игру и жанр не называть.** Слова вроде `shooter game map`, `rusty`, `dented`, `sun-baked` уводят окружение в фактуры. Материалы описывать как smooth, plain, rounded, toy-like.
@@ -75,6 +76,9 @@ Full-bleed banner illustration: a seaside promenade on a clear morning. The toy,
    - рука слева красная, справа оранжевая; нога слева оранжевая, справа красная;
    - пуговицы с белым крестиком, шов-«лесенка» на лбу, три бубенца;
    - на лапах нет пальцев, выступа-«большого пальца», складок;
+   - на лапах нет круглого шва: шов идёт одной петлёй вдоль края руки, как на эталоне;
+   - нет деталей, которых нет на эталоне: лишних швов, заплаток, манжет, карманов, одежды поверх тела (аксессуары из запроса не в счёт);
+   - если маскот перевёрнут или лежит, цвета рук и ног поменялись сторонами вместе с колпаком;
    - крупная голова, короткие ноги, нет провисающего пуза; фигура маскота одна;
    - иерархия: маскот самый насыщенный и контрастный, главные предметы обведены, средний план и фон без линии и тише;
    - окружение гладкое и округлое, без фактур; нет крупных красных и оранжевых предметов;
@@ -95,6 +99,7 @@ Full-bleed banner illustration: a seaside promenade on a clear morning. The toy,
 Для оценки результата, в промпт не вносить:
 
 - пальцев нет никогда; кисть — круглый конец руки;
+- шов на руке идёт одной петлёй вдоль края руки; отдельного круглого шва на лапе нет — кружок на лапе это брак;
 - блик на бубенце — один маленький мягкий овал; на пояске бубенца бликов нет;
 - швы тёмным оттенком своей ткани, на стыке красного и оранжевого тёмно-красные; горизонтального шва и линии на щиколотке нет;
 - обводка тёмным локальным цветом, не чёрная; заливка плоская с одной ступенью тени, без объёмного «3D»-шейдинга;
